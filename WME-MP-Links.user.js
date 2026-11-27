@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WME MP Links
 // @namespace    https://github.com/
-// @version      1.0.2
+// @version      1.0.3
 // @description  Creates clickable links for any web URLs found on MPs.
 // @author       Thynamelessone
 // @match        https://www.waze.com/*editor*
@@ -19,7 +19,7 @@
 
     const SCRIPT_ID = "WME-MP-Links";
     const SCRIPT_NAME = "WME MP Links";
-    const updateMessage = "Fixed bug where script failed to load following refresh";
+    const updateMessage = "";
 
     const URL_REGEX_TEST = /(?:https?:\/\/|www\.)[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(?:\/[^\s<"'`;,]*)?/i;
     const URL_REGEX_MATCH = /(?:https?:\/\/|www\.)[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(?:\/[^\s<"'`;,]*)?/gi;
