@@ -18,7 +18,7 @@
 
     const SCRIPT_ID = "WME-MP-Links";
     const SCRIPT_NAME = "WME MP Links";
-    const updateMessage = "";
+    const updateMessage = "Performance Improvements";
 
     const URL_REGEX_TEST = /(?:https?:\/\/|www\.)[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(?:\/[^\s<"'`;,]*)?/i;
     const URL_REGEX_MATCH = /(?:https?:\/\/|www\.)[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}(?:\/[^\s<"'`;,]*)?/gi;
